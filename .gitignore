@@ -1,0 +1,55 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+env/
+resume_ai_env/
+
+# Environment variables / secrets
+.env
+
+# AI model files
+*.pt
+*.pth
+*.bin
+*.onnx
+
+# Data privacy
+data/raw/
+data/private/
+data/uploads/
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Vector database
+backend/vector_db/chroma_data/
+
+# Logs
+logs/
+*.log
+
+# Node
+node_modules/
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
